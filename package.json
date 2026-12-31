@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node init && next dev --turbopack",
-    "build": "node init && next build --turbopack",
-    "start": "node init && NODE_ENV=production node server.js",
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "NODE_ENV=production node server.js",
     "lint": "eslint"
   },
   "dependencies": {
